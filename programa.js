@@ -41,3 +41,4 @@ console.log("Total com frete: R$ " + totalComFrente.toFixed(2));
 
 
 
+//Desafio - calculo de frete
